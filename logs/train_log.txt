@@ -1,0 +1,42 @@
+[Epoch 1] Loss: 7.7016 | Train Acc: 18.87%
+[Epoch 2] Loss: 3.3622 | Train Acc: 55.79%
+[Epoch 3] Loss: 2.1959 | Train Acc: 70.57%
+[Epoch 3] Localization Acc: 37.40%
+[Epoch 4] Loss: 1.5760 | Train Acc: 78.18%
+[Epoch 5] Loss: 1.2245 | Train Acc: 82.75%
+[Epoch 6] Loss: 0.8673 | Train Acc: 88.22%
+[Epoch 6] Localization Acc: 40.65%
+[Epoch 7] Loss: 0.7464 | Train Acc: 89.61%
+[Epoch 8] Loss: 1.0166 | Train Acc: 85.59%
+[Epoch 9] Loss: 0.9738 | Train Acc: 88.49%
+[Epoch 9] Localization Acc: 40.59%
+📦 Saved model_32.pth (Localization Acc ≥ 32%)
+📦 Saved model_35.pth (Localization Acc ≥ 35%)
+[Epoch 10] Loss: 0.9383 | Train Acc: 89.19%
+[Epoch 11] Loss: 0.9282 | Train Acc: 88.89%
+[Epoch 12] Loss: 0.9076 | Train Acc: 89.36%
+[Epoch 12] Localization Acc: 40.75%
+[Epoch 13] Loss: 0.8906 | Train Acc: 89.16%
+[Epoch 14] Loss: 0.8863 | Train Acc: 89.29%
+[Epoch 15] Loss: 0.8695 | Train Acc: 89.44%
+[Epoch 15] Localization Acc: 40.46%
+[Epoch 16] Loss: 0.8623 | Train Acc: 88.91%
+[Epoch 17] Loss: 0.8294 | Train Acc: 89.79%
+[Epoch 18] Loss: 0.8459 | Train Acc: 89.21%
+[Epoch 18] Localization Acc: 40.47%
+[Epoch 19] Loss: 0.8426 | Train Acc: 89.36%
+[Epoch 20] Loss: 0.8278 | Train Acc: 89.82%
+[Epoch 21] Loss: 0.8225 | Train Acc: 90.01%
+[Epoch 21] Localization Acc: 41.03%
+[Epoch 22] Loss: 0.8164 | Train Acc: 90.27%
+[Epoch 23] Loss: 0.8260 | Train Acc: 90.01%
+[Epoch 24] Loss: 0.8226 | Train Acc: 90.22%
+[Epoch 24] Localization Acc: 40.30%
+[Epoch 25] Loss: 0.8253 | Train Acc: 90.09%
+[Epoch 26] Loss: 0.8242 | Train Acc: 89.82%
+[Epoch 27] Loss: 0.8190 | Train Acc: 89.89%
+[Epoch 27] Localization Acc: 40.13%
+[Epoch 28] Loss: 0.8223 | Train Acc: 89.66%
+[Epoch 29] Loss: 0.8174 | Train Acc: 89.99%
+[Epoch 30] Loss: 0.8295 | Train Acc: 89.71%
+[Epoch 30] Localization Acc: 40.21%
